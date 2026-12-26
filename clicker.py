@@ -22,11 +22,11 @@ else:
 pygame.mixer.init()
 
 meows = [
-    pygame.mixer.Sound(os.path.join(BASE_DIR, "sounds", "sound_garage-cat-meow-3-fx-306179.mp3")),
-    pygame.mixer.Sound(os.path.join(BASE_DIR, "sounds", "sound_garage-cat-meow-8-fx-306184.mp3")),
-    pygame.mixer.Sound(os.path.join(BASE_DIR, "sounds", "yomecerlm3-meow-460686.mp3"))]
+    pygame.mixer.Sound(os.path.join(BASE_DIR, "sounds", "sound_garage-cat-meow-3-fx-306179.ogg")),
+    pygame.mixer.Sound(os.path.join(BASE_DIR, "sounds", "sound_garage-cat-meow-8-fx-306184.ogg")),
+    pygame.mixer.Sound(os.path.join(BASE_DIR, "sounds", "yomecerlm3-meow-460686.ogg"))]
 
-coin_volume = 0.5
+coin_volume = 1
 for soundik in meows:
     soundik.set_volume(coin_volume)
 
@@ -58,7 +58,7 @@ saving = savingpath / "save_data"
 
 def getprogresik():
     with shelve.open(str(saving)) as db:
-        return(db.get("clicks", 0), db.get("perclick", 1), db.get("coinchance", 0.05), db.get("nyavcoins", 0))
+        return(db.get("clicks", 0), db.get("perclick", 1), db.get("coinchance", 0.1), db.get("nyavcoins", 0))
 def savikprogresik():
     with shelve.open(str(saving)) as db:
         db["clicks"] = clicks 
