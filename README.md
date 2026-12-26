@@ -7,7 +7,7 @@
 **Download sourse code from last release, download libreries and run it:**
 
 ```
-pip install customtkinter pillow
+pip install customtkinter pillow pygame
 ```
 ```
 python clicker.py
