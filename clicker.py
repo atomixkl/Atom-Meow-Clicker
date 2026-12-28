@@ -115,7 +115,7 @@ nyavbutton.bind("<Leave>", relizik, add="+")
 
 
 settingsopen = False
-settingswdw = ctk.CTkFrame(app, width=900, height=600, corner_radius=16, fg_color="#0d0c0c", border_width=2, border_color="#34323b")
+settingswdw = ctk.CTkFrame(app, width=950, height=600, corner_radius=16, fg_color="#0d0c0c", border_width=2, border_color="#34323b")
 
 mainsettingslabel = ctk.CTkLabel(settingswdw, text="Settings", font=("Arial", 30, "bold"))
 mainsettingslabel.place(anchor="center", rely=0.05, relx=0.5)
@@ -172,7 +172,7 @@ def reset_confirm():
 
 def resetdisable(_=None):
     enable = resetentry.get().strip() == "RESET"
-    resetconfirm.configure(state="normal" if enable else "disabled", fg_color="#eb171e" if enable else "#bf080e", text_color="#ffffff" if enable else "#c9c9c9")
+    resetconfirm.configure(state="normal" if enable else "disabled", fg_color="#eb1e25" if enable else "#bf080e", text_color="#ffffff" if enable else "#c9c9c9")
 resetentry.bind("<KeyRelease>", resetdisable)
 
 
@@ -185,13 +185,13 @@ resetconfirm.place(anchor="center", rely=0.7, relx=0.65)
 
 
 settingscloseb = ctk.CTkButton(settingswdw, image=closeimage, text="", width=20, height=22, fg_color="#fc1239", hover_color="#ad021e", command=settings_close)
-settingscloseb.place(anchor="center", rely=0.05, relx=0.96)
+settingscloseb.place(anchor="center", rely=0.05, relx=0.965)
 
 settingsopenb = ctk.CTkButton(app, image=settingsimage, text="", width=30, height=32, command=settings_open)
 settingsopenb.place(anchor="center", rely=0.95, relx=0.96)
 
 settingsreset = ctk.CTkButton(settingswdw, image=trashcanimage, text="", width=40, height=42, fg_color="#fc1239", hover_color="#ad021e", command=reset_open)
-settingsreset.place(anchor="center", rely=0.94, relx=0.955)
+settingsreset.place(anchor="center", rely=0.94, relx=0.958)
 
 
 app.protocol("WM_DELETE_WINDOW", wdwclose)
